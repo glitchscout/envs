@@ -9,10 +9,10 @@ persistence:
 dialogue:
   advance: dialogue_next
 
-# Threadbare boots into an intro dialogue over the main menu, and the menu takes no choice until it is dismissed. Every
-# generated test starts here (as a Background): a test that opens a scene does that first, so these steps only matter on
-# the menu.
+# Threadbare boots into a splash screen (a logo animation) that dialogue_next skips, then fades in the title screen; the
+# menu takes no choice until the fade ends and it focuses Start. Every generated test starts here (as a Background): a
+# test that opens a scene does that first, so these steps only matter on the menu.
 start:
   - When the player waits 1 second
   - And the player taps "dialogue_next"
-  - And the player waits 3 seconds
+  - And the player waits for "id=menu_start focused=true" to be visible within 10 seconds
