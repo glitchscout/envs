@@ -12,7 +12,8 @@
 # What the generator is told about the game: the names the env's integration exposes.
 context: |
   Scenes: tutorial_ruined_village, tutorial_stealth, tutorial_ink_combat, tutorial_void_runner
-  Entities: arun, bridge, repel_powerup, spirit_thread, void
+  Entities: arun, repel_powerup, spirit_thread, void
+  Markers: bridge
   UI: menu_start, menu_continue, menu_options
   Actions: move_left, move_right, move_up, move_down, running, interact, dialogue_next, pause
   Events: dialogue_started, dialogue_ended, quest_changed, abilities_changed, player_defeated, interaction_started,
